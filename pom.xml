@@ -31,7 +31,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <quarkus.version>4.0.1</quarkus.version>
-        <datafaker.version>2.7.0</datafaker.version>
+        <datafaker.version>3.0.0</datafaker.version>
     </properties>
 
     <dependencyManagement>
